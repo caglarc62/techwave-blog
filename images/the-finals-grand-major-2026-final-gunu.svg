@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">THE FINALS Grand Major 2026 final günü</title>
+  <desc id="desc">TechWave için hazırlanmış, Stockholm'deki Grand Major final gününü anlatan özgün editoryal kapak görseli.</desc>
+  <defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3157d5"/><stop offset="1" stop-color="#152b77"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#17252f" stroke-opacity=".07"/></pattern></defs>
+  <rect width="1200" height="600" fill="#f6f4ef"/><rect width="1200" height="600" fill="url(#grid)"/>
+  <path d="M710 0h490v600H710z" fill="#e7edf3"/><circle cx="1010" cy="280" r="203" fill="#d5f46b"/>
+  <path d="M782 430h340v22H782zM820 392h264v27H820zM862 344h180v39H862z" fill="url(#blue)"/>
+  <path d="M930 212h46l21 31 20-31h46l-8 52c-3 29-26 49-58 49s-55-20-58-49z" fill="#17252f"/><path d="M954 222h65l-4 28h-57z" fill="#d5f46b"/>
+  <path d="M1062 220h36v113h-36zM1080 188l30 35h-60z" fill="#3157d5"/>
+  <text x="76" y="82" fill="#3157d5" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="4">TECHWAVE  /  OYUN GÜNDEMİ</text>
+  <text x="76" y="160" fill="#17252f" font-family="Georgia,serif" font-size="70" font-weight="700">THE FINALS</text>
+  <text x="76" y="238" fill="#17252f" font-family="Georgia,serif" font-size="70" font-weight="700">Grand Major</text>
+  <text x="76" y="300" fill="#3157d5" font-family="Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="2">FINAL GÜNÜ</text>
+  <text x="78" y="355" fill="#64717a" font-family="Arial,sans-serif" font-size="23">5 takım • 3 taç • tek dünya şampiyonu</text>
+  <rect x="76" y="405" width="212" height="58" rx="4" fill="#3157d5"/><text x="102" y="443" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700">29 KASIM 2026</text>
+  <text x="76" y="526" fill="#64717a" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">DREAMHACK STOCKHOLM · İSVEÇ</text>
+</svg>

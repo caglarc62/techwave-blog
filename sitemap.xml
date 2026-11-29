@@ -3,9 +3,15 @@
   
   <url>
     <loc>https://techwaveblog.site/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://techwaveblog.site/articles/the-finals-grand-major-2026-final-gunu-saat-format-twitch-drops.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://techwaveblog.site/articles/apple-m6-macbook-pro-imac-turkiye-fiyat-on-siparis.html</loc>
