@@ -1921,3 +1921,112 @@ html.tw-anim body { animation: twPageIn .5s ease both; }
 
 /* Makale icindeki gorseller hicbir zaman tasmasin */
 .article-content img { max-width: 100%; height: auto; }
+
+/* ---------- Canva-inspired TechWave editorial refresh ---------- */
+:root {
+  --tw-surface: #ffffff;
+  --tw-surface-soft: #f3f8fa;
+  --tw-ink: #102630;
+  --tw-muted: #53666e;
+  --tw-line: #dce8eb;
+  --tw-cyan: #087f8c;
+  --tw-mint: #b9f36a;
+}
+
+html[data-theme="light"] body,
+body:not([data-theme="dark"]) {
+  background: var(--tw-surface-soft);
+  color: var(--tw-ink);
+}
+
+.site-header, .header {
+  background: rgba(248, 251, 252, .94) !important;
+  border-bottom-color: rgba(16, 38, 48, .08) !important;
+  box-shadow: 0 8px 28px rgba(17, 48, 58, .045);
+}
+.site-header::after, .header::after { opacity: .28; }
+.logo img { filter: none; }
+.logo { text-shadow: none; }
+nav a::after { box-shadow: none; background: var(--tw-cyan); }
+.theme-toggle:hover, .search-open-btn:hover { box-shadow: 0 5px 18px rgba(8, 127, 140, .14); }
+
+.hero-showcase {
+  --hero-accent: var(--tw-mint);
+  min-height: min(660px, calc(100svh - 72px));
+  background:
+    radial-gradient(ellipse at 78% 40%, rgba(27, 157, 172, .2), transparent 38%),
+    linear-gradient(118deg, #0b202b 0%, #103642 58%, #125365 100%);
+}
+.hero-track { min-height: 550px; }
+.hero-inner { padding-top: 32px; padding-bottom: 92px; }
+.hero-showcase h1, .hero-showcase h2 {
+  max-width: 11.5ch;
+  font-size: clamp(2.6rem, 5vw, 4.55rem);
+  letter-spacing: -.055em;
+}
+.hero-showcase .badge { letter-spacing: .08em; }
+.hero-visual { width: min(53%, 650px); height: min(78%, 480px); right: 0; }
+.hero-visual img { filter: drop-shadow(0 24px 36px rgba(0, 0, 0, .24)); }
+.hero-cta { background: #b9f36a; box-shadow: 0 10px 26px rgba(0, 0, 0, .15); }
+.hero-controls { bottom: 22px; }
+.hero-pick { border-top-color: rgba(232, 243, 245, .18); }
+.hero-pick.is-active { border-color: var(--tw-mint); }
+
+.content-layout { padding-top: clamp(28px, 4vw, 46px); }
+.card-grid { gap: clamp(15px, 2vw, 22px); }
+.card, .catalog-card, .related-card {
+  border: 1px solid var(--tw-line);
+  border-radius: 18px;
+  box-shadow: 0 8px 26px rgba(15, 48, 58, .055);
+}
+.card:hover, .catalog-card:hover, .related-card:hover {
+  border-color: rgba(8, 127, 140, .3);
+  box-shadow: 0 18px 36px rgba(15, 48, 58, .11);
+}
+.card::before { display: none; }
+.card-image, .card-img { aspect-ratio: 16 / 9; background: #e9f1f3; }
+.card-image img, .card-img img { object-fit: cover; }
+.card-content { padding: 18px 19px 20px; }
+.card-content h3 { line-height: 1.34; letter-spacing: -.025em; }
+.card-content p { line-height: 1.62; }
+.card-tags span, .card-tag { background: #e7f5f3; color: #087f76; }
+.sidebar-widget, .popular-widget, .newsletter-cta {
+  border-color: var(--tw-line);
+  border-radius: 18px;
+  box-shadow: 0 8px 26px rgba(15, 48, 58, .055);
+}
+
+.article-title { letter-spacing: -.05em; }
+.article-hero img, .article-content figure img { border-radius: 20px !important; }
+.article-content { max-width: 720px; font-size: 1.075rem; line-height: 1.85; }
+.article-content h2 { letter-spacing: -.035em; }
+:root[data-theme="light"] .site-footer,`n:root[data-theme="light"] .footer { background: #0b202b !important; }
+
+@media (max-width: 900px) {
+  .hero-showcase { min-height: 660px; }
+  .hero-track { min-height: 600px; }
+  .hero-inner { padding-top: 56px; padding-bottom: 142px; }
+  .hero-visual { width: 56%; height: 56%; }
+  .hero-controls { bottom: 16px; }
+}
+@media (max-width: 600px) {
+  .hero-showcase { min-height: min(760px, max(660px, calc(100svh - 64px))); }
+  .hero-track { min-height: 610px; }
+  .hero-inner { padding-top: 42px; padding-bottom: 158px; }
+  .hero-showcase h1, .hero-showcase h2 { max-width: 11ch; font-size: clamp(2.5rem, 11vw, 3.65rem); }
+  .hero-visual { width: 74%; height: 39%; right: -7%; opacity: .5; }
+  .hero-controls { bottom: 13px; }
+  .hero-pick { min-height: 40px; padding: 0 6px; }
+  .hero-arrow, .hero-pause { width: 36px; height: 36px; }
+  .card, .catalog-card { border-radius: 15px; }
+  .card-content { padding: 14px; }
+}
+@media (max-width: 480px) {
+  .card { display: block; }
+  .card-image, .card-img { aspect-ratio: 16 / 9; height: auto; min-height: 0; }
+  .card-content { padding: 15px 15px 17px; }
+  .card-content h3 { font-size: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-showcase::before, .hero-visual::before, .hero-visual img { animation: none !important; }
+}
