@@ -3,9 +3,15 @@
   
   <url>
     <loc>https://techwaveblog.site/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+</url>
+  <url>
+    <loc>https://techwaveblog.site/articles/kuantum-sonrasi-sifreleme-uyarisi-2026-gecis-rehberi.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://techwaveblog.site/articles/subnautica-2-tar-trek-guncellemesi-yeni-bolge-frog-turkce.html</loc>
