@@ -1,64 +1,62 @@
 [
     {
+        "s":  "bellwright-atli-sefer-guncellemesi-atlar-ciftcilik-sunucular-2026",
+        "t":  "Bellwright: Atlı Sefer Güncellemesi Bugün Geliyor",
+        "d":  "7 Aralık 2026",
+        "c":  "Oyun"
+    },
+    {
         "s":  "skylrk-audio-target-urunleri-fiyat-ozellik-2026",
         "t":  "SKYLRK Audio Bugün Target’ta: LED’li USB-C Kulaklık, DOMO Hoparlör ve Fiyatlar",
         "d":  "6 Aralık 2026",
         "c":  "Donanım"
     },
-  {"s":"sharp-simple-sumaho-8-ozellikleri-fiyat-satis-2026","t":"Sharp Simple Sumaho 8 Bugün Satışta: Büyük Ekran, Kolay Tuşlar ve Özellikleri","d":"4 Aralık 2026","c":"Mobil"},
-  {"s":"kuantum-sonrasi-sifreleme-uyarisi-2026-gecis-rehberi","t":"Kuantum Sonrası Şifreleme Uyarısı: Panik mi, Geçiş Zamanı mı?","d":"3 Aralık 2026","c":"Siber Güvenlik"},
- {
-  "s": "subnautica-2-tar-trek-guncellemesi-yeni-bolge-frog-turkce",
-  "t": "Subnautica 2 Tar Trek Güncellemesi: Yeni Bölge, FROG Şasisi ve Türkçe",
-  "d": "1 Aralık 2026",
-  "c": "Oyun"
- },
- {
-  "s": "steam-awards-2026-son-adaylik-gunu-turkiye-saati-nasil-yapilir",
-  "t": "Steam Awards 2026: Son Adaylık Günü, Türkiye Saati ve Nasıl Aday Gösterilir?",
-  "d": "30 Kasım 2026",
-  "c": "Oyun"
- },
- {
-  "s": "the-finals-grand-major-2026-final-gunu-saat-format-twitch-drops",
-  "t": "THE FINALS Grand Major 2026 Final Günü: Saat, Format ve Twitch Drops",
-  "d": "29 Kasım 2026",
-  "c": "Oyun"
- },
- {
-  "s": "hollow-knight-silksong-sea-of-sorrow-cherry-time-27-kasim-2026",
-  "t": "Silksong Sea of Sorrow: Cherry Time Yayını Türkiye Saati ve Bilinenler",
-  "d": "27 Kasım 2026",
-  "c": "Oyun"
- },
- {
-  "s": "github-actions-ci-cd-rehberi",
-  "t": "GitHub Actions ile İlk Otomasyonun: CI/CD Rehberi",
-  "d": "25 Kasım 2026",
-  "c": "Yazılım"
- },
- {
-  "s": "telefon-depolama-alani-temizleme-rehberi",
-  "t": "Telefon Depolama Alanı Nasıl Temizlenir? Android ve iPhone Rehberi",
-  "d": "19 Kasım 2026",
-  "c": "Mobil"
- },
- {
-  "s": "python-api-fastapi-rehberi",
-  "t": "Python ile API Geliştirme: FastAPI ile REST Servis Yazma Rehberi",
-  "d": "18 Kasım 2026",
-  "c": "Python"
- },
- {
-  "s": "defi-merkeziyetsiz-finans-rehberi",
-  "t": "DeFi (Merkeziyetsiz Finans) Nedir? Nasıl Çalışır ve Riskleri",
-  "d": "18 Kasım 2026",
-  "c": "Blockchain"
- },
- {
-  "s": "python-excel-csv-veri-isleme-rehberi",
-  "t": "Python ile Excel ve CSV: Veri İşleme Rehberi (2026)",
-  "d": "17 Kasım 2026",
-  "c": "Python"
- }
+    {
+        "s":  "sharp-simple-sumaho-8-ozellikleri-fiyat-satis-2026",
+        "t":  "Sharp Simple Sumaho 8 Bugün Satışta: Büyük Ekran, Kolay Tuşlar ve Özellikleri",
+        "d":  "4 Aralık 2026",
+        "c":  "Mobil"
+    },
+    {
+        "s":  "kuantum-sonrasi-sifreleme-uyarisi-2026-gecis-rehberi",
+        "t":  "Kuantum Sonrası Şifreleme Uyarısı: Panik mi, Geçiş Zamanı mı?",
+        "d":  "3 Aralık 2026",
+        "c":  "Siber Güvenlik"
+    },
+    {
+        "s":  "subnautica-2-tar-trek-guncellemesi-yeni-bolge-frog-turkce",
+        "t":  "Subnautica 2 Tar Trek Güncellemesi: Yeni Bölge, FROG Şasisi ve Türkçe",
+        "d":  "1 Aralık 2026",
+        "c":  "Oyun"
+    },
+    {
+        "s":  "steam-awards-2026-son-adaylik-gunu-turkiye-saati-nasil-yapilir",
+        "t":  "Steam Awards 2026: Son Adaylık Günü, Türkiye Saati ve Nasıl Aday Gösterilir?",
+        "d":  "30 Kasım 2026",
+        "c":  "Oyun"
+    },
+    {
+        "s":  "the-finals-grand-major-2026-final-gunu-saat-format-twitch-drops",
+        "t":  "THE FINALS Grand Major 2026 Final Günü: Saat, Format ve Twitch Drops",
+        "d":  "29 Kasım 2026",
+        "c":  "Oyun"
+    },
+    {
+        "s":  "hollow-knight-silksong-sea-of-sorrow-cherry-time-27-kasim-2026",
+        "t":  "Silksong Sea of Sorrow: Cherry Time Yayını Türkiye Saati ve Bilinenler",
+        "d":  "27 Kasım 2026",
+        "c":  "Oyun"
+    },
+    {
+        "s":  "github-actions-ci-cd-rehberi",
+        "t":  "GitHub Actions ile İlk Otomasyonun: CI/CD Rehberi",
+        "d":  "25 Kasım 2026",
+        "c":  "Yazılım"
+    },
+    {
+        "s":  "telefon-depolama-alani-temizleme-rehberi",
+        "t":  "Telefon Depolama Alanı Nasıl Temizlenir? Android ve iPhone Rehberi",
+        "d":  "19 Kasım 2026",
+        "c":  "Mobil"
+    }
 ]

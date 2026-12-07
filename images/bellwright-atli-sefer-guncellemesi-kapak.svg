@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Bellwright atlı sefer güncellemesi</title>
+  <desc id="desc">Ortaçağ esintili TechWave illüstrasyonunda atlı bir yolcu, köy ve sabah ışığı.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#102d3a"/><stop offset="1" stop-color="#c18b51"/></linearGradient>
+    <linearGradient id="field" x2="0" y2="1"><stop stop-color="#536449"/><stop offset="1" stop-color="#172c2c"/></linearGradient>
+    <linearGradient id="cape" x2="1" y2="1"><stop stop-color="#d7a756"/><stop offset="1" stop-color="#9f5736"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/><circle cx="910" cy="175" r="73" fill="#f1c27b" opacity=".9"/>
+  <path d="M0 367 160 305l120 47 175-121 183 112 121-72 200 80 125-69 116 72v276H0Z" fill="#263d3c"/>
+  <path d="M0 438 196 360l170 52 174-103 197 110 173-75 290 85v201H0Z" fill="url(#field)"/>
+  <g fill="#1a2d30"><path d="M116 342v-105l76-64 78 64v110h-30v-91H149v86Z"/><path d="M181 173h17v55h-17z"/><path d="M246 365v-78l54-46 57 46v82h-26v-65h-61v61Z"/><path d="M292 223h15v45h-15z"/></g>
+  <path d="M0 522q230-60 421-17t398 9 381 0v116H0Z" fill="#17292a"/>
+  <g transform="translate(465 265)">
+    <path d="M36 171q38-55 99-52l77 18 37 51-9 39-48 4-18-34-76 4-22 38-43-6 10-43-39 4-15-17Z" fill="#553c2e" stroke="#e8c38b" stroke-width="6" stroke-linejoin="round"/>
+    <path d="m174 135 23-45 42-13 32 20-5 35-28 20-35-10" fill="#553c2e" stroke="#e8c38b" stroke-width="6" stroke-linejoin="round"/>
+    <path d="m222 94 8-30 12 24m-1 0 26-17-12 27" fill="#553c2e" stroke="#e8c38b" stroke-width="5"/>
+    <path d="m77 221-10 82m87-78 16 80m47-64-2 66m38-70 16 67" stroke="#b98b5f" stroke-width="14" stroke-linecap="round"/>
+    <path d="M104 116q-22-57 20-85l53 11 19 36-18 42-54 14Z" fill="#26353b" stroke="#e8c38b" stroke-width="6"/>
+    <path d="m107 82-42-34 26 61 31 24" fill="url(#cape)" stroke="#efcb8e" stroke-width="5"/>
+    <path d="M152 31 145-8m-14 4 43 0" stroke="#d2ad70" stroke-width="7" stroke-linecap="round"/>
+    <path d="m190 90 58 24" stroke="#e7ce9f" stroke-width="7"/>
+    <circle cx="162" cy="49" r="4" fill="#f3d49a"/>
+  </g>
+  <rect x="42" y="40" width="322" height="47" rx="23" fill="#f4d28c"/><text x="65" y="71" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#19313a">TECHWAVE · OYUN GÜNDEMİ</text>
+  <text x="48" y="530" font-family="Arial,sans-serif" font-size="59" font-weight="800" fill="#fff7e8">BELLWRIGHT</text>
+  <text x="51" y="578" font-family="Arial,sans-serif" font-size="27" font-weight="600" fill="#f3cf91">ATLI SEFER GÜNCELLEMESİ · 7 ARALIK</text>
+</svg>
