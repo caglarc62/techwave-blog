@@ -2159,6 +2159,23 @@ html[data-theme="dark"] .hero-showcase {
 html[data-theme="dark"] .hero-cta { background: #d5f46b; }
 html[data-theme="dark"] .card-grid > .card:first-child { grid-column: span 2; }
 
+/* Mobile article contrast: keep light-theme reading text dark and solid. */
+html[data-theme="light"] .article-page .article-title,
+html[data-theme="light"] .article-page .article-content h2,
+html[data-theme="light"] .article-page .article-content h3 {
+  color: #17252f;
+  -webkit-text-fill-color: #17252f;
+  background: none;
+}
+html[data-theme="light"] .article-page .article-content p,
+html[data-theme="light"] .article-page .article-content li,
+html[data-theme="light"] .article-page .article-content figcaption,
+html[data-theme="light"] .article-page .article-content .image-credit {
+  color: #344b56;
+}
+html[data-theme="light"] .article-page .article-content strong { color: #17252f; }
+html[data-theme="light"] .article-page .article-content a { color: #2148a8; }
+
 @media (max-width: 900px) {
   html[data-theme="light"] .hero-copy { width: 66%; }
   html[data-theme="light"] .hero-showcase h1,

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1290" role="img" aria-labelledby="title desc">
+  <title id="title">Bellwright güncellemesinin üç ana yeniliği</title>
+  <desc id="desc">Atlı keşif, tarım ve taşıma, çok oyunculu sunucular için üç dikey bilgi kartı.</desc>
+  <rect width="760" height="1290" rx="34" fill="#122d34"/>
+  <text x="42" y="66" fill="#f0cc8d" font-family="Arial,sans-serif" font-size="31" font-weight="700">7 ARALIK GÜNCELLEMESİ</text>
+  <g transform="translate(30 102)">
+    <rect width="700" height="350" rx="25" fill="#203e43" stroke="#648879" stroke-width="3"/>
+    <circle cx="350" cy="115" r="82" fill="#d8a75d" opacity=".22"/>
+    <path d="M252 137q30-45 78-38l58 15 20 34-13 29h-30l-15-24-51 9-20 30-28-7 6-26-18 1-10-17Z" fill="#d6b883"/>
+    <path d="m394 120 19-36 36-8 26 17-5 29-24 16-29-8" fill="#d6b883"/>
+    <path d="m299 184-7 52m57-51 11 53m49-46v49m28-49 7 50" stroke="#bb8d60" stroke-width="12" stroke-linecap="round"/>
+    <text x="34" y="278" fill="#fff5df" font-family="Arial,sans-serif" font-size="34" font-weight="700">ATLI KEŞİF VE SAVAŞ</text>
+    <text x="34" y="322" fill="#e0e8df" font-family="Arial,sans-serif" font-size="27">At yetiştir, donat ve mızrakla hücuma katıl.</text>
+  </g>
+  <g transform="translate(30 470)">
+    <rect width="700" height="350" rx="25" fill="#203e43" stroke="#648879" stroke-width="3"/>
+    <circle cx="350" cy="115" r="82" fill="#d8a75d" opacity=".22"/>
+    <path d="M236 126h288v88H236z" fill="#6a854d"/><path d="M244 141h272m-272 24h272m-272 24h272" stroke="#e1ce96" stroke-width="8"/>
+    <path d="M300 128v84m76-84v84m76-84v84" stroke="#d4bf83" stroke-width="7"/>
+    <path d="m302 94 44-43 48 24 31-20 37 48-23 43H304Z" fill="#bd935c"/>
+    <text x="34" y="278" fill="#fff5df" font-family="Arial,sans-serif" font-size="34" font-weight="700">TARIM VE TAŞIMA</text>
+    <text x="34" y="322" fill="#e0e8df" font-family="Arial,sans-serif" font-size="27">Tarlaları çiz, saban ve at arabası kullan.</text>
+  </g>
+  <g transform="translate(30 838)">
+    <rect width="700" height="350" rx="25" fill="#203e43" stroke="#648879" stroke-width="3"/>
+    <circle cx="350" cy="115" r="82" fill="#d8a75d" opacity=".22"/>
+    <rect x="282" y="58" width="136" height="105" rx="11" fill="#d2bb88"/><rect x="298" y="73" width="104" height="70" rx="5" fill="#264a53"/>
+    <path d="M320 184h60m-30-21v21" stroke="#d2bb88" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="322" cy="107" r="11" fill="#80b79e"/><circle cx="350" cy="107" r="11" fill="#e3ba6e"/><circle cx="378" cy="107" r="11" fill="#80b79e"/>
+    <text x="34" y="278" fill="#fff5df" font-family="Arial,sans-serif" font-size="34" font-weight="700">BİRLİKTE OYNA</text>
+    <text x="34" y="322" fill="#e0e8df" font-family="Arial,sans-serif" font-size="27">Sunucu tarayıcısı ve PC-konsol çapraz oyunu.</text>
+  </g>
+</svg>
