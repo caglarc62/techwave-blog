@@ -1934,7 +1934,7 @@ html.tw-anim body { animation: twPageIn .5s ease both; }
 }
 
 html[data-theme="light"] body,
-body:not([data-theme="dark"]) {
+html:not([data-theme="dark"]) body {
   background: var(--tw-surface-soft);
   color: var(--tw-ink);
 }
@@ -2000,7 +2000,8 @@ nav a::after { box-shadow: none; background: var(--tw-cyan); }
 .article-hero img, .article-content figure img { border-radius: 20px !important; }
 .article-content { max-width: 720px; font-size: 1.075rem; line-height: 1.85; }
 .article-content h2 { letter-spacing: -.035em; }
-:root[data-theme="light"] .site-footer,`n:root[data-theme="light"] .footer { background: #0b202b !important; }
+html[data-theme="light"] .site-footer,
+html[data-theme="light"] .footer { background: #17252f !important; }
 
 @media (max-width: 900px) {
   .hero-showcase { min-height: 660px; }
