@@ -1535,6 +1535,28 @@ input, textarea { border-color: var(--border); border-radius: 10px; background: 
 .cookie-ok:hover { background: var(--primary-hover); }
 @media (max-width: 560px) { .cookie-notice { flex-direction: column; text-align: center; } }
 
+/* ---------- Ayrıntılı çerez tercihleri ---------- */
+.cookie-notice {
+  left: 16px; right: 16px; bottom: 16px; width: min(920px, calc(100% - 32px));
+  max-width: 920px; display: grid; grid-template-columns: minmax(220px, 1.3fr) minmax(210px, 1fr);
+  align-items: center; gap: 12px 24px; padding: 20px 22px;
+}
+.cookie-copy strong { display: block; margin-bottom: 4px; color: var(--text); font-size: 1rem; }
+.cookie-copy p { line-height: 1.5; }
+.cookie-options, .cookie-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.cookie-options label { display: inline-flex; align-items: center; gap: 6px; color: var(--text); font-size: .85rem; }
+.cookie-options input { accent-color: var(--primary); width: 16px; height: 16px; }
+.cookie-actions { grid-column: 1 / -1; justify-content: flex-end; }
+.cookie-actions button { border: 1px solid var(--border); border-radius: 999px; background: transparent; color: var(--text); font: inherit; font-size: .82rem; font-weight: 700; padding: 9px 13px; cursor: pointer; }
+.cookie-actions .cookie-accept { border-color: var(--primary); background: var(--primary); color: #fff; }
+.cookie-actions button:hover { border-color: var(--primary-hover); }
+.cookie-actions button:focus-visible, .cookie-options input:focus-visible, [data-cookie-settings]:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+@media (max-width: 640px) {
+  .cookie-notice { grid-template-columns: 1fr; max-height: min(70vh, 520px); overflow-y: auto; padding: 17px; }
+  .cookie-actions { grid-column: auto; justify-content: stretch; }
+  .cookie-actions button { flex: 1 1 100%; }
+}
+
 /* ---------- Erişilebilirlik: bağlantılar renkten bağımsız ayırt edilebilir ---------- */
 .article-content p a, .article-content li a, .site-page p a, .site-page li a {
   text-decoration-line: underline; text-decoration-thickness: 1px;

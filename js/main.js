@@ -343,24 +343,116 @@
 
   initPopular();
 
-  /* ---------- Çerez Bildirimi (KVKK) ---------- */
+  /* ---------- Çerez tercihleri ----------
+     Analitik ve reklam etiketleri yalnızca ilgili tercih kaydedildikten sonra yüklenir.
+     Tercih anahtarı sürümlüdür; eski "Tamam" bildirimi açık rıza sayılmaz. */
   function initCookieNotice() {
-    try { if (localStorage.getItem('tw-cookie-ok')) return; } catch (e) { return; }
-    var bar = document.createElement('div');
-    bar.className = 'cookie-notice';
-    bar.setAttribute('role', 'dialog');
-    bar.setAttribute('aria-label', 'Çerez bildirimi');
-    bar.innerHTML =
-      '<p>Bu site, deneyimi geliştirmek ve reklamları ölçmek için çerez kullanır. ' +
-      'Ayrıntılar için <a href="' + PATH + 'gizlilik-politikasi.html">Gizlilik Politikası</a>' +
-      ' sayfasına bakabilirsiniz.</p>' +
-      '<button type="button" class="cookie-ok">Tamam</button>';
-    document.body.appendChild(bar);
-    bar.querySelector('.cookie-ok').addEventListener('click', function () {
-      try { localStorage.setItem('tw-cookie-ok', '1'); } catch (e) {}
-      bar.classList.add('is-hidden');
-      setTimeout(function () { bar.remove(); }, 400);
-    });
+    var consentKey = 'tw-consent-v1';
+    var saved = null;
+    try { saved = JSON.parse(localStorage.getItem(consentKey) || 'null'); } catch (e) {}
+
+    function loadAnalytics() {
+      if (window.__twMetricaLoaded) return;
+      window.__twMetricaLoaded = true;
+      window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
+      window.ym.l = window.ym.l || Date.now();
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://mc.yandex.ru/metrika/tag.js?id=112858721';
+      document.head.appendChild(script);
+      window.ym(112858721, 'init', {
+        ssr: true, webvisor: false, clickmap: true, ecommerce: 'dataLayer',
+        referrer: document.referrer, url: location.href,
+        accurateTrackBounce: true, trackLinks: true
+      });
+    }
+
+    function loadAds() {
+      if (window.__twAdsLoaded) return;
+      window.__twAdsLoaded = true;
+      var script = document.createElement('script');
+      script.async = true;
+      script.crossOrigin = 'anonymous';
+      script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3459052960619900';
+      document.head.appendChild(script);
+    }
+
+    function applyPreferences(prefs) {
+      if (prefs.analytics === true) loadAnalytics();
+      if (prefs.ads === true) loadAds();
+    }
+
+    function savePreferences(analytics, ads) {
+      var prefs = { version: 1, necessary: true, analytics: !!analytics, ads: !!ads, savedAt: new Date().toISOString() };
+      try { localStorage.setItem(consentKey, JSON.stringify(prefs)); } catch (e) {}
+      var wasRevoked = !!(saved && ((saved.analytics && !prefs.analytics) || (saved.ads && !prefs.ads)));
+      saved = prefs;
+      if (wasRevoked) {
+        location.reload();
+        return;
+      }
+      applyPreferences(prefs);
+      render(false);
+    }
+
+    function render(show) {
+      var existing = document.querySelector('.cookie-notice');
+      if (existing) existing.remove();
+      if (!show) return;
+
+      var bar = document.createElement('section');
+      bar.className = 'cookie-notice';
+      bar.setAttribute('aria-label', 'Gizlilik ve çerez tercihleri');
+      bar.innerHTML =
+        '<div class="cookie-copy"><strong>Gizlilik tercihlerin</strong>' +
+        '<p>Gerekli site işlevleri her zaman açıktır. Analitik ve reklam etiketlerini seçimin olmadan yüklemeyiz. ' +
+        '<a href="' + PATH + 'gizlilik-politikasi.html">Gizlilik Politikası</a></p></div>' +
+        '<div class="cookie-options">' +
+        '<label><input type="checkbox" checked disabled> Gerekli</label>' +
+        '<label><input type="checkbox" class="cookie-analytics"> Analitik</label>' +
+        '<label><input type="checkbox" class="cookie-ads"> Reklam</label></div>' +
+        '<div class="cookie-actions">' +
+        '<button type="button" class="cookie-accept">Tümünü kabul et</button>' +
+        '<button type="button" class="cookie-save">Seçimi kaydet</button>' +
+        '<button type="button" class="cookie-reject">Yalnızca gerekli</button></div>';
+      document.body.appendChild(bar);
+      if (saved) {
+        bar.querySelector('.cookie-analytics').checked = saved.analytics === true;
+        bar.querySelector('.cookie-ads').checked = saved.ads === true;
+      }
+      bar.querySelector('.cookie-accept').addEventListener('click', function () { savePreferences(true, true); });
+      bar.querySelector('.cookie-reject').addEventListener('click', function () { savePreferences(false, false); });
+      bar.querySelector('.cookie-save').addEventListener('click', function () {
+        savePreferences(bar.querySelector('.cookie-analytics').checked, bar.querySelector('.cookie-ads').checked);
+      });
+    }
+
+    var footerLinks = document.querySelector('.site-footer .footer-links');
+    var footerNav = document.querySelector('.site-footer nav');
+    var footerTarget = footerLinks || footerNav;
+    if (footerTarget && !footerTarget.querySelector('[data-cookie-settings]')) {
+      var link = document.createElement('a');
+      link.href = '#cookie-preferences';
+      link.textContent = 'Çerez tercihleri';
+      link.setAttribute('data-cookie-settings', 'true');
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        render(true);
+        var analytics = document.querySelector('.cookie-analytics');
+        if (analytics) analytics.focus();
+      });
+      if (footerLinks) {
+        var item = document.createElement('li');
+        item.appendChild(link);
+        footerLinks.appendChild(item);
+      } else {
+        footerNav.appendChild(link);
+      }
+    }
+
+    if (saved && saved.version !== 1) saved = null;
+    applyPreferences(saved || {});
+    render(!saved);
   }
 
   initCookieNotice();
