@@ -2220,3 +2220,113 @@ html[data-theme="light"] .article-page .article-content a { color: #2148a8; }
   html[data-theme="light"] .card-image, html[data-theme="light"] .card-img,
   html[data-theme="dark"] .card-image, html[data-theme="dark"] .card-img { aspect-ratio: 16 / 9; height: auto; min-height: 0; }
 }
+
+/* ---------- Sensorium-inspired TechWave orbital hero ---------- */
+.hero-showcase { --orbit-cyan: 112, 232, 255; --orbit-violet: 193, 134, 255; --orbit-lime: 213, 244, 107; }
+.hero-orbit {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  contain: paint;
+  opacity: .78;
+  background:
+    radial-gradient(2px 2px at 72% 22%, rgba(var(--orbit-cyan), .85) 40%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 91% 35%, rgba(255,255,255,.72) 40%, transparent 100%),
+    radial-gradient(2px 2px at 82% 72%, rgba(var(--orbit-violet), .8) 40%, transparent 100%),
+    radial-gradient(1px 1px at 65% 63%, rgba(255,255,255,.72) 40%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 96% 58%, rgba(var(--orbit-lime), .8) 40%, transparent 100%);
+}
+.hero-orbit::before {
+  content: "";
+  position: absolute;
+  top: 47%;
+  right: 8%;
+  width: min(43vw, 560px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(var(--orbit-cyan), .20), rgba(var(--orbit-violet), .10) 38%, transparent 70%);
+  filter: blur(14px);
+  transform: translateY(-50%);
+  animation: twNebulaBreathe 8s ease-in-out infinite alternate;
+}
+.hero-orbit::after {
+  content: "";
+  position: absolute;
+  top: 49%;
+  right: -5%;
+  width: min(69vw, 920px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(from 20deg, transparent 0 9%, rgba(var(--orbit-cyan),.54) 10%, transparent 11% 34%, rgba(var(--orbit-violet),.4) 36%, transparent 37% 68%, rgba(var(--orbit-lime),.5) 70%, transparent 71%);
+  -webkit-mask: radial-gradient(circle, transparent 0 64%, #000 64.4% 64.8%, transparent 65.2%);
+  mask: radial-gradient(circle, transparent 0 64%, #000 64.4% 64.8%, transparent 65.2%);
+  transform: translateY(-50%) rotateX(66deg) rotate(-18deg);
+  animation: twNebulaRing 58s linear infinite;
+}
+.hero-orbit__ring {
+  position: absolute;
+  top: 49%;
+  right: -3%;
+  display: block;
+  width: min(68vw, 900px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(var(--orbit-cyan), .24);
+  border-radius: 50%;
+  box-shadow: 0 0 26px rgba(var(--orbit-cyan), .08), inset 0 0 24px rgba(var(--orbit-cyan), .035);
+  transform: translateY(-50%) rotateX(66deg) rotate(-18deg);
+  animation: twOrbitTurn 74s linear infinite;
+}
+.hero-orbit__ring--middle {
+  top: 48%;
+  right: 1%;
+  width: min(58vw, 760px);
+  border-color: rgba(var(--orbit-violet), .30);
+  transform: translateY(-50%) rotateX(66deg) rotate(27deg);
+  animation-duration: 54s;
+  animation-direction: reverse;
+}
+.hero-orbit__ring--inner {
+  top: 50%;
+  right: 7%;
+  width: min(47vw, 620px);
+  border-color: rgba(var(--orbit-lime), .25);
+  transform: translateY(-50%) rotateX(66deg) rotate(56deg);
+  animation-duration: 42s;
+}
+.hero-orbit__satellite {
+  position: absolute;
+  z-index: 1;
+  top: 27%;
+  right: 20%;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: rgb(var(--orbit-cyan));
+  box-shadow: 0 0 10px 3px rgba(var(--orbit-cyan), .56), 0 0 34px rgba(var(--orbit-cyan), .54);
+  animation: twSatelliteDrift 7s ease-in-out infinite alternate;
+}
+.hero-orbit__satellite--lime { top: 70%; right: 35%; width: 7px; height: 7px; background: rgb(var(--orbit-lime)); box-shadow: 0 0 18px rgba(var(--orbit-lime), .9); animation-delay: -2.2s; animation-duration: 9s; }
+.hero-orbit__satellite--violet { top: 36%; right: 8%; width: 6px; height: 6px; background: rgb(var(--orbit-violet)); box-shadow: 0 0 16px rgba(var(--orbit-violet), .9); animation-delay: -4s; animation-duration: 8s; }
+.hero-track { z-index: 1; }
+@keyframes twOrbitTurn { from { rotate: 0deg; } to { rotate: 360deg; } }
+@keyframes twNebulaRing { from { rotate: 0deg; } to { rotate: -360deg; } }
+@keyframes twNebulaBreathe { from { opacity: .5; scale: .9; } to { opacity: 1; scale: 1.08; } }
+@keyframes twSatelliteDrift { from { transform: translate3d(-7px, 8px, 0) scale(.78); } to { transform: translate3d(10px, -12px, 0) scale(1.18); } }
+html[data-theme="light"] .hero-showcase { --orbit-cyan: 65, 132, 212; --orbit-violet: 112, 130, 220; --orbit-lime: 174, 197, 60; }
+html[data-theme="light"] .hero-orbit { opacity: .44; }
+html[data-theme="light"] .hero-orbit__ring { border-color: rgba(var(--orbit-cyan), .22); box-shadow: 0 0 22px rgba(var(--orbit-cyan), .045); }
+html[data-theme="light"] .hero-orbit__ring--middle { border-color: rgba(var(--orbit-violet), .2); }
+html[data-theme="light"] .hero-orbit__ring--inner { border-color: rgba(var(--orbit-lime), .2); }
+@media (max-width: 768px) {
+  .hero-orbit { opacity: .48; }
+  .hero-orbit::after { right: -28%; width: 112vw; }
+  .hero-orbit__ring { right: -28%; width: 112vw; }
+  .hero-orbit__ring--middle { right: -21%; width: 98vw; }
+  .hero-orbit__ring--inner { right: -11%; width: 80vw; }
+  .hero-orbit__satellite { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-orbit::before, .hero-orbit::after, .hero-orbit__ring, .hero-orbit__satellite { animation: none !important; }
+}
