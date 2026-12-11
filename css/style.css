@@ -1482,6 +1482,73 @@ input, textarea { border-color: var(--border); border-radius: 10px; background: 
 @media(max-width:460px) { .catalog-grid { grid-template-columns:1fr; }.category-art { height:178px; }.catalog-card-body { min-height:0;padding:17px; }.catalog-card h3 { font-size:1.05rem; }.catalog-card-body>p { -webkit-line-clamp:2; }.category-filter { min-height:39px;padding:6px 10px;font-size:.77rem; } }
 @media(prefers-reduced-motion:reduce) { .catalog-card { animation:none;transition:none; }.catalog-card:hover,.category-filter:hover { transform:none; } }
 
+/* ---------- TechWave brand refresh: mark and category discovery ---------- */
+.logo img { height: 42px; max-height: 42px; width: auto; filter: none; }
+.site-header .logo { min-width: 176px; }
+.category-page { background: #f5f8fc; }
+.category-page .catalog-hero {
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 82% 36%, rgba(64, 194, 231, .24), transparent 27%),
+    radial-gradient(ellipse at 18% 104%, rgba(132, 102, 240, .22), transparent 34%),
+    linear-gradient(118deg, #0b1726 0%, #112d46 54%, #124455 100%);
+}
+.category-page .catalog-hero::before {
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background-image: linear-gradient(rgba(208, 239, 255, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(208, 239, 255, .045) 1px, transparent 1px);
+  background-size: 44px 44px; mask-image: linear-gradient(90deg, transparent, #000 60%, transparent);
+}
+.category-page .catalog-hero-inner { min-height: 370px; }
+.category-page .catalog-hero h1 { max-width: 720px; font-size: clamp(2.8rem, 6vw, 5rem); }
+.category-page .catalog-hero h1 em { color: #80f0e5; }
+.category-page .catalog-hero-orbit { border-color: rgba(117, 225, 244, .42); animation: twCatalogPulse 9s ease-in-out infinite alternate; }
+.category-page .orbit-core { background: linear-gradient(145deg, #22c7c9, #5263ea 65%, #9862f4); }
+.category-page .catalog-stat { max-width: 620px; margin-top: 20px; }
+.category-page .catalog-stat strong { color: #9af5ec; }
+.category-page .catalog-main { max-width: 1320px; }
+.category-page .catalog-intro { align-items: center; margin-bottom: 28px; }
+.category-page .catalog-intro h2 { color: #142633; }
+.category-page .catalog-intro > p { padding: 9px 13px; border: 1px solid #dce5ef; border-radius: 999px; background: #fff; color: #46596b; }
+.category-page .catalog-controls { gap: 15px; padding: 17px; border: 1px solid #dce5ef; border-radius: 16px; background: #fff; box-shadow: 0 10px 34px rgba(18, 43, 66, .055); }
+.category-page .category-filters { gap: 8px; padding-bottom: 2px; }
+.category-page .category-filter { min-height: 40px; border-color: #dce5ef; border-radius: 10px; background: #f8fafd; color: #33495d; }
+.category-page .category-filter:hover { border-color: #6a8df0; color: #365ac1; background: #f1f5ff; }
+.category-page .category-filter.is-active { border-color: #315ce6 !important; color: #fff !important; background: linear-gradient(115deg, #245bd8, #6954dd) !important; box-shadow: 0 5px 14px rgba(53, 88, 210, .2); }
+.category-page .category-filter b { color: #55697c; background: #eaf0f7; }
+.category-page .category-filter.is-active b { color: #fff; background: rgba(255,255,255,.2); }
+.category-page .catalog-search { max-width: none; min-height: 50px; border-color: #dce5ef; border-radius: 11px; background: #f8fafd; box-shadow: none; }
+.category-page .catalog-search:focus-within { background: #fff; }
+.category-page .catalog-grid { gap: 20px; }
+.category-page .catalog-card { border-color: #dce5ef; border-radius: 15px; background: #fff; box-shadow: 0 8px 24px rgba(18, 43, 66, .055); }
+.category-page .catalog-card:hover { border-color: #b6c8ed; box-shadow: 0 16px 34px rgba(18, 43, 66, .12); }
+.category-page .category-art { height: 190px; }
+.category-page .category-art img { opacity: .84; }
+.category-page .category-art-icon { width: 62px; height: 62px; border-radius: 18px; background: rgba(6, 19, 34, .62); }
+.category-page .catalog-card-body { min-height: 224px; padding: 19px; }
+.category-page .catalog-card h3 { font-size: 1.04rem; }
+.category-page .catalog-pill { color: #284cc2; background: #edf1ff; }
+.category-page .catalog-read { color: #2853cc; }
+html[data-theme="dark"] .category-page { background: #0b1220; }
+html[data-theme="dark"] .category-page .catalog-intro h2 { color: #eef4ff; }
+html[data-theme="dark"] .category-page .catalog-intro > p,
+html[data-theme="dark"] .category-page .catalog-controls,
+html[data-theme="dark"] .category-page .catalog-card { border-color: #2d3a4e; background: #141f30; color: #d8e5f4; }
+html[data-theme="dark"] .category-page .category-filter,
+html[data-theme="dark"] .category-page .catalog-search { border-color: #34435a; background: #101a29; color: #d8e5f4; }
+html[data-theme="dark"] .category-page .catalog-card h3 a { color: #f0f5fb; }
+@keyframes twCatalogPulse { from { box-shadow: 0 0 30px rgba(34,211,238,.07), inset 0 0 25px rgba(34,211,238,.03); } to { box-shadow: 0 0 76px rgba(34,211,238,.2), inset 0 0 52px rgba(34,211,238,.1); } }
+@media (max-width: 700px) {
+  .logo img { height: 38px; max-height: 38px; }
+  .category-page .catalog-hero-inner { padding-top: 42px; }
+  .category-page .catalog-hero h1 { max-width: 9ch; font-size: clamp(2.65rem, 11vw, 3.7rem); }
+  .category-page .catalog-hero-orbit { opacity: .32; }
+  .category-page .catalog-controls { padding: 12px; border-radius: 13px; }
+  .category-page .category-filters { gap: 7px; }
+  .category-page .catalog-grid { gap: 14px; }
+  .category-page .category-art { height: 164px; }
+}
+@media (prefers-reduced-motion: reduce) { .category-page .catalog-hero-orbit { animation: none; } }
+
 /* =================================================================
    TechWave — AdSense duzeltme paketi (2026-11-19)
    ================================================================= */
