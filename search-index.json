@@ -1,5 +1,15 @@
 [
 {
+    "t": "Azure Storage Kesintisi: Ne Oldu, Kimler Etkilendi ve Ne Yapılmalı?",
+    "s": "azure-storage-kesintisi-13-14-aralik-2026-ne-oldu",
+    "c": "Yazılım",
+    "e": "13–14 Aralık Azure Storage kesintisinin Microsoft olay kaydındaki zaman çizelgesi, Host Agent bulguları, bağlı servisler ve kullanıcılar için kontrol listesi.",
+    "d": "14 Aralık 2026",
+    "i": "https://techwaveblog.site/images/azure-storage-kesintisi-2026-kapak.svg",
+    "h": "Microsoft Azure Storage kesintisi 13 14 Aralık 2026 Host Agent RDAgent bellek bozulması sanal makineler veritabanı yedekleme kurtarma",
+    "x": "Azure Storage outage December 13 14 2026 Host Agent RDAgent failures recovery timeline resilience cloud reliability"
+  },
+{
     "t": "Xiaomi 18 Tanıtıldı: 7.250 mAh Pil, Çift 200 MP Kamera ve Çin Fiyatı",
     "s": "xiaomi-18-tanitildi-ozellikler-fiyat-turkiye-2026",
     "c": "Mobil",
