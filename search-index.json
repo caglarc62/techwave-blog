@@ -300,21 +300,21 @@
   "t": "Oyunda FPS Artırma Rehberi: 2026'da 12 Etkili Çözüm",
   "s": "oyunda-fps-artirma-rehberi",
   "c": "Oyun",
-  "e": "Çözünürlük, gölge, sürücü, ısı ve arka plan: hiçbir şey satın almadan kare hızını artıran adım adım rehber.",
+  "e": "Kare süresi hesaplayıcısı, FPS darboğazı teşhisi ve 12 ölçülebilir çözüm. Temsili A/B ölçümüyle donanım yükseltmeden önce sorunu belirleyin.",
   "d": "4 Kasım 2026",
   "i": "https://techwaveblog.site/images/fps-artirma-2026-1.svg",
-  "h": "Oyunda FPS Artırma Rehberi: 2026'da 12 Etkili Çözüm | FPS neden düşer? | En yüksek getiriyi sağlayan 4 ayar | 12 etkili çözüm | Donanım tarafı: ısı, sürücü ve bellek | Ölçün, iyileştirin, tekrar ölçün | Donanım yükseltme gerekli mi? | Kare hızı, gecikme ve göz konforu | Sıkça Sorulan Sorular | Sonuç",
-  "x": "Oyun akıcı gitmediğinde ilk refleks donanımım yetersiz demek olur; ama çoğu durumda sorun donanım değil, ayarlardır. Doğru sırayla yapıldığında, hiçbir şey satın almadan kare hızında ciddi bir sıçrama elde etmek mümkün."
+  "h": "Oyunda FPS Artırma Rehberi: 2026'da 12 Etkili Çözüm | İlk olarak neyi ölçmelisiniz? | FPS hedefi ve kare süresi hesaplayıcısı | 12 çözümü güvenli bir sırayla deneyin | Darboğazı anlamak için üç karşılaştırma | Örnek A/B ölçüm planı | Yükseltme almadan önce | Kaynaklar ve güncelleme notu",
+  "x": "FPS hedefini kare başına milisaniyeye dönüştürün: 1000 / FPS. 60 FPS için 16,67 ms, 120 FPS için 8,33 ms. A/B ölçüm protokolü, 1% low, GPU ve CPU yükü, sıcaklık, çözünürlük, gölge, DLSS/FSR/XeSS, VRAM ve kare süresi grafiği."
  },
  {
   "t": "Ev Wi-Fi Ağı Güvenliği: Ağınızı Koruyan 10 Somut Adım",
   "s": "ev-wifi-guvenlik-rehberi",
   "c": "Siber Güvenlik",
-  "e": "WPA3, güçlü şifre, firmware güncelleme, WPS kapatma ve misafir ağı: ev ağınızı koruyan 10 uygulanabilir adım.",
+  "e": "Ev Wi-Fi güvenliği için 10 adım, misafir ağı doğrulama yöntemi, güvenli parola tavsiyeleri ve işaretlenebilir kontrol formu.",
   "d": "3 Kasım 2026",
   "i": "https://techwaveblog.site/images/wifi-guvenlik-2026-1.svg",
-  "h": "Ev Wi-Fi Ağı Güvenliği: Ağınızı Koruyan 10 Somut Adım | Wi-Fi güvenliği neden bu kadar önemli? | 1. Şifreleme standardını WPA3'e yükseltin | 2. Uzun ve benzersiz bir şifre belirleyin | 3. Modem firmware'ini güncelleyin | 4. WPS'yi kapatın | 5. Yönetim arayüzünü dış dünyaya kapatın | 6. Bağlı cihazları düzenli olarak gözden geçirin | 7. Misafir ağı açın | 8. Güvenilir bir DNS kullanın | 9. Gereksiz portları ve UPnP'yi kapatın | 10. Ağı düzenli olarak test edin | Sıkça Sorulan Sorular | Sonuç",
-  "x": "Ev ağınız, kapılarınızın ardındaki tüm cihazların ortak kapısıdır. Bunu bir kez açtığınızda, içeri yalnızca siz girmezsiniz: telefonlar, televizyonlar, kameralar, termostatlar ve misafirlerin cihazları da aynı koridorda dolaşır."
+  "h": "Ev Wi-Fi Ağı Güvenliği: Ağınızı Koruyan 10 Somut Adım | Başlamadan önce: bağlantıyı kaybetmemek için hazırlık | 1. Şifreleme standardını kontrol edin | 2. Wi-Fi ve yönetici şifrelerini birbirinden ayırın | 3. Üretici yazılımını (firmware) güncelleyin | 4. WPS'yi ve istemediğiniz eşleştirme seçeneklerini kapatın | 5. Yönetim panelini koruyun | 6. Bağlı cihazları tanıyın | 7. Misafir ağı kurun ve ayrımı doğrulayın | 8. DNS ayarlarını bilinçli değerlendirin | 9. Güvenlik duvarı, UPnP ve port yönlendirmelerini gözden geçirin | 10. Cihaz güncellemelerini ve hesap güvenliğini unutmayın | Ev ağı kontrol formu | Kaynaklar ve değişiklik kaydı",
+  "x": "WPA3, WPA2-AES ve geçiş modu; yönetici parolası, firmware güncellemesi, WPS, uzaktan yönetim, bağlı cihazlar, misafir ağı doğrulaması, DNS ve güvenlik duvarı. Form gerçek parola veya ağ adresi istemez."
  },
  {
   "t": "Python ile Web Scraping: 2026'da Güncel ve Etik Rehber",
@@ -940,11 +940,11 @@
   "t": "Programlama Dili Seçimi 2026: Hedefine Göre Doğru Dili Bulma Rehberi",
   "s": "programlama-dili-secimi-2026-hedefe-gore-karar-rehberi",
   "c": "Yazılım",
-  "e": "Hangi programlama dilini öğrenmeli? Web, veri bilimi, yapay zeka, mobil, oyun ve sistem programlama hedeflerine göre Python, JavaScript/TypeScript, Java, C#, C++, Rust, Go, Kotlin ve Swift karşılaştır",
+  "e": "Hedefinize göre programlama dili seçin; aynı problemi Python ve JavaScript ile çözün, test senaryoları ve bitirilebilir ilk proje planıyla öğrenin.",
   "d": "12 Ekim 2026",
   "i": "https://images.pexels.com/photos/27427258/pexels-photo-27427258.jpeg?auto=compress&cs=tinysrgb&w=1200",
-  "h": "Programlama Dili Seçimi: En Sık Yapılan Hata | Hedefinize Göre Doğru Dil | Python: Neden Herkesin İlk Tavsiyesi? | JavaScript ve TypeScript: Web'in Zorunlu Dili | Java, C# ve Go: Kurumsal Güç Üçlüsü | Java | C# | Go",
-  "x": "Programlama Dili Seçimi: En Sık Yapılan Hata \"Hangi dili öğrenmeliyim?\" sorusu, programlama yolculuğunun en çok vakit kaybettiren sorusudur. Cevabın kendisi bir dil adı değil, hedefin kendisidir: hangi işi yapmak istediğinizi bilmeden dil seçmek, aylarca uğraşıp işe yaramayan bir beceri kazanmak demektir. Gerçek şu: diller birbirine çok benziyor. Değişken, döngü, fonksiyon, koşul — hepsinde var. Bir dili öğrendikten sonra ikincisini haftalar içinde kavramak mümkündür. Bu yüzden ilk seçim kritiktir ama geri dönülemez değildir . Asıl yanlış, hiçbir şey öğrenmemektir. Bu rehber hedefinize göre doğru dili 10 dakikada seçmenizi sağlayacak. Hedefinize Göre Doğru Dil Programlama kariyeri tek bir kapı değil, birkaç ana yoldan oluşur. Hedefinize karşılık gelen diller: Hedef Birinci Seçenek Alternatif Web sitesi / frontend JavaScript (+ TypeScript) HTML/CSS temeli Web backend / API Python veya JavaScript (Node.js) Java, Go, C# Veri bilimi / makine öğrenmesi Python R, Julia, SQL Yapay zeka / LLM uygulamaları Python TypeScript (API tarafı) Mobil uygulama (iOS) Swift Flutter (Dart) Mobil uygulama (Android) Kotlin Flutter (Dart), React Native Oyun geliştirme C++ (Unreal) / C# (Unity) GDScript (G"
+  "h": "Programlama Dili Seçimi 2026: Hedefine Göre Doğru Dili Bulma Rehberi | Hedefinize göre ilk dil ve ilk proje | Python mu JavaScript mi? Aynı problemi iki dilde çözün | Python örneği | JavaScript örneği | Dil seçimi için 4 ölçüt | İlk proje için dört aşamalı çalışma planı | Sık sorulan sorular | İlk dilim mutlaka Python olmalı mı? | Rust bellek hatalarını tamamen engeller mi? | Yapay zekâ kod yazarken neden dil öğreneyim? | Hangi dil daha yüksek maaş sağlar? | Öğrenme kaynakları ve güncelleme notu",
+  "x": "Python ve JavaScript ile 30 dakika veya üzerindeki oturumları toplayan alıştırma. 20, 35, 10, 50 örneğinin çıktısı 85. Hedefe göre web, API, veri, mobil, oyun ve sistem programlama; Unity C#, Unreal C++ veya Blueprint, Kotlin, Swift, Go, Java, Rust; resmi Python ve MDN kaynakları."
  },
  {
   "t": "PS5 Windows 10 Uyumluluk Rehberi: DualSense'i PC'ye Bağlama ve Remote Play (2026)",
