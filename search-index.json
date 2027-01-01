@@ -180,10 +180,10 @@
   "t": "Telefon Pil Ömrü Nasıl Uzatılır: Batarya Sağlığı Rehberi (2026)",
   "s": "telefon-pil-omru-batarya-sagligi-rehberi",
   "c": "Mobil",
-  "e": "Doğru şarj kuralları, hızlı şarjın gerçeği, Android ve iOS batarya sağlığı ölçümü, ekran-konum tüketimi ve 30 günlük pil deneyi.",
+  "e": "Şarj optimizasyonu, iPhone, Pixel ve Galaxy pil sağlığı kontrolü, sıcaklık ve 30 günlük ölçüm deneyi.",
   "d": "14 Kasım 2026",
   "i": "https://techwaveblog.site/images/telefon-pil-omru-2026-1.png",
-  "h": "Telefon Pil Ömrü Nasıl Uzatılır: Batarya Sağlığı Rehberi (2026) | Mobil Telefon Pil Ömrü Nasıl Uzatılır: Batarya Sağlığı Rehberi 📅 14 Kasım 2026 ⏱ 10 dk okuma 👤 Çağlar ÇELİK Görsel: TechWave tarafından hazırlandı. Telefonunuz akşam olmadan şarj bitiriyorsa suç çoğu zaman pilde değil, alışkanlıktadır. Lityum iyon bataryalar ömürlerini nasıl tükettiklerini net kuralarla biliyorlar: aşırı yüksek şarj, aşırı düşük şarj, sıcak ve zaman. Bu beşini yönettiğinizde aynı ",
+  "h": "Telefon Pil Ömrü Nasıl Uzatılır | Pil kapasitesi ve kullanım süresi | iPhone, Pixel, Samsung Galaxy batarya sağlığı | Şarj optimizasyonu | 30 günlük ölçüm deneyi",
   "x": "telefon pil ömrü, batarya sağlığı, şarj kuralları, hızlı şarj, pil neden eskir, android pil, iphone pil sağlığı"
  },
  {
@@ -280,11 +280,11 @@
   "t": "Veri Yedekleme Rehberi: 3-2-1 Kuralı ve Kurtarma Stratejileri",
   "s": "veri-yedekleme-rehberi-3-2-1-kurali",
   "c": "Siber Güvenlik",
-  "e": "Yedek neden bozulur, tam ile artımlı yedek farkı ve 30 dakikada kurulan otomatik yedek planı.",
+  "e": "3-2-1 kuralı, bulut eşzamanlaması ile yedek farkı, tam ve artımlı yedek zinciri, 200 GB kapasite örneği ve güvenli kurtarma testi.",
   "d": "7 Kasım 2026",
   "i": "https://techwaveblog.site/images/veri-yedekleme-2026-1.svg",
-  "h": "Veri Yedekleme Rehberi: 3-2-1 Kuralı ve Kurtarma Stratejileri | 3-2-1 kuralı nedir? | Yedek neden bozulur? | Yedekleme yöntemleri | Hangi veriler gerçekten yedeklenmeli? | Bulut mu, yerel mi? | 30 dakikada başlangıç planı | Yedekleme sıklığını belirleme | Planı gözden geçirin | Sıkça Sorulan Sorular | Sonuç",
-  "x": "Yedeklemenin tek gerçek ölçütü, veriyi geri yükleyebilmektir. Disk üzerinde yedek yazan bir klasörün varlığı, dosyalarınızın güvende olduğu anlamına gelmez. Fidye yazılımı, disk arızası veya yanlışlıkla bir silme işlemi, çoğu zaman yedeğin de bağlandığı anda onu götürür."
+  "h": "Veri Yedekleme Rehberi | 3-2-1 kuralı | Artımlı ve fark yedek zinciri | 200 GB kapasite örneği | Senkronizasyon ve bağımsız yedek | Güvenli kurtarma testi",
+  "x": "Tam yedek, artımlı yedek, fark yedeği, bulut eşzamanlaması, iCloud Fotoğrafları, depolama kapasitesi ve ayrı klasöre geri yükleme"
  },
  {
   "t": "Windows 11 Gizlilik Ayarları: Verinizi Toplayan 12 Ayarı Kapatma Rehberi",

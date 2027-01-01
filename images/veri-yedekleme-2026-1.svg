@@ -26,7 +26,7 @@
 
   <!-- 3-2-1 diyagrami -->
   <rect x="600" y="130" width="480" height="340" rx="20" fill="#0c1526" stroke="#1e3a5f" stroke-width="2"/>
-  <text x="632" y="176" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#64748b" letter-spacing="3">YEDAKLEME KATMANLARI</text>
+  <text x="632" y="176" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#64748b" letter-spacing="3">YEDEKLEME KATMANLARI</text>
 
   <g font-family="Inter, Arial, sans-serif">
     <g>
@@ -44,8 +44,8 @@
     <g>
       <rect x="632" y="360" width="416" height="70" rx="12" fill="#132033" stroke="#4ade80" stroke-width="2"/>
       <text x="656" y="396" font-size="26" font-weight="800" fill="#86efac">1</text>
-      <text x="700" y="394" font-size="21" fill="#e2e8f0">kopya uzakta / çevrimdışı</text>
-      <text x="700" y="420" font-size="18" fill="#64748b">bulut veya bağlantısı kesilmiş disk</text>
+      <text x="700" y="394" font-size="21" fill="#e2e8f0">kopya farklı konumda</text>
+      <text x="700" y="420" font-size="18" fill="#64748b">erişimi güvenli, bağımsız kopya</text>
     </g>
   </g>
 

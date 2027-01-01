@@ -24,14 +24,14 @@
     <g>
       <rect x="550" y="128" width="570" height="106" rx="16" fill="#132033" stroke="#22d3ee" stroke-width="2"/>
       <text x="582" y="166" font-size="25" font-weight="800" fill="#67e8f9">Tam yedek (Full)</text>
-      <text x="582" y="196" font-size="20" fill="#94a3b8">Her şeyi baştan kopyalar. En güvenilir,</text>
+      <text x="582" y="196" font-size="20" fill="#94a3b8">Her şeyi baştan kopyalar. Basittir,</text>
       <text x="582" y="222" font-size="20" fill="#94a3b8">ama en yavaş ve en çok alan tutar</text>
     </g>
     <g>
       <rect x="550" y="248" width="570" height="106" rx="16" fill="#132033" stroke="#a855f7" stroke-width="2"/>
       <text x="582" y="286" font-size="25" font-weight="800" fill="#c4b5fd">Artımlı (Incremental)</text>
-      <text x="582" y="316" font-size="20" fill="#94a3b8">Yalnızca değişen dosyaları yazar.</text>
-      <text x="582" y="342" font-size="20" fill="#94a3b8">Hızlı ve alan dostu — günlük kullanım</text>
+      <text x="582" y="316" font-size="20" fill="#94a3b8">Önceki yedekten beri değişenleri alır.</text>
+      <text x="582" y="342" font-size="20" fill="#94a3b8">Klasik zincirde ara yedekler de gerekir.</text>
     </g>
     <g>
       <rect x="550" y="368" width="570" height="106" rx="16" fill="#132033" stroke="#fbbf24" stroke-width="2"/>

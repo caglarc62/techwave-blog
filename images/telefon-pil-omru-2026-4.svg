@@ -15,7 +15,7 @@
   <rect width="1200" height="600" fill="url(#glowD)"/>
 
   <text x="70" y="110" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="800" fill="#ffffff">30 Günlük Pil Deneyi</text>
-  <text x="70" y="152" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="500" fill="#94a3b8">Ölç → Sınır → Temizlik → Karşılaştır</text>
+  <text x="70" y="152" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="500" fill="#94a3b8">Ölç → Ekranı dene → Bir uygulamayı dene → Karşılaştır</text>
 
   <g font-family="Inter, Arial, sans-serif">
     <g>
@@ -32,23 +32,23 @@
     <g>
       <rect x="340" y="210" width="250" height="240" rx="16" fill="#0c1526" stroke="#4ade80" stroke-width="2"/>
       <text x="366" y="256" font-size="22" font-weight="800" fill="#86efac">2. HAFTA</text>
-      <text x="366" y="292" font-size="19" font-weight="700" fill="#e2e8f0">Sınır</text>
+      <text x="366" y="292" font-size="19" font-weight="700" fill="#e2e8f0">Ekran</text>
       <g font-size="16" fill="#94a3b8">
-        <text x="366" y="330">%20 – %80 bandı</text>
-        <text x="366" y="358">manuel parlaklık %70</text>
-        <text x="366" y="386">optimize dolma açık</text>
-        <text x="366" y="414">şarjda oyun yok</text>
+        <text x="366" y="330">bir ekran ayarı seç</text>
+        <text x="366" y="358">diğer ayarlar sabit</text>
+        <text x="366" y="386">benzer kullanımda ölç</text>
+        <text x="366" y="414">sonucu kaydet</text>
       </g>
     </g>
     <g>
       <rect x="610" y="210" width="250" height="240" rx="16" fill="#0c1526" stroke="#f59e0b" stroke-width="2"/>
       <text x="636" y="256" font-size="22" font-weight="800" fill="#fbbf24">3. HAFTA</text>
-      <text x="636" y="292" font-size="19" font-weight="700" fill="#e2e8f0">Temizlik</text>
+      <text x="636" y="292" font-size="19" font-weight="700" fill="#e2e8f0">Bir uygulama</text>
       <g font-size="16" fill="#94a3b8">
-        <text x="636" y="330">konum izinleri daralt</text>
-        <text x="636" y="358">arka plan yenilemesi kapalı</text>
-        <text x="636" y="386">gereksiz bildirimler sus</text>
-        <text x="636" y="414">yazılımı güncelle</text>
+        <text x="636" y="330">yüksek tüketeni seç</text>
+        <text x="636" y="358">arka plan ayarını dene</text>
+        <text x="636" y="386">diğer ayarları koru</text>
+        <text x="636" y="414">sonucu kaydet</text>
       </g>
     </g>
     <g>
@@ -57,13 +57,13 @@
       <text x="906" y="292" font-size="19" font-weight="700" fill="#e2e8f0">Karşılaştır</text>
       <g font-size="16" fill="#94a3b8">
         <text x="906" y="330">1. haftayla kıyasla</text>
-        <text x="906" y="358">hedef: %15–25 iyileşme</text>
-        <text x="906" y="386">kalanı değil ekranı izle</text>
-        <text x="906" y="414">iyi geleni rutine al</text>
+        <text x="906" y="358">benzer günleri kıyasla</text>
+        <text x="906" y="386">artış garanti değil</text>
+        <text x="906" y="414">işe yarayanı sürdür</text>
       </g>
     </g>
 
     <rect x="70" y="490" width="1060" height="60" rx="14" fill="#132033" stroke="#1e3a5f" stroke-width="2"/>
-    <text x="98" y="528" font-size="21" font-weight="700" fill="#e2e8f9">Karar verirken yüzdeye değil, ekran süresi grafiğine bakın — %80 altı ve pik performans uyarısı değişime işarettir</text>
+    <text x="98" y="528" font-size="21" font-weight="700" fill="#e2e8f9">Daha uzun kullanım, fiziksel pil kapasitesinin geri kazanıldığı anlamına gelmez.</text>
   </g>
 </svg>
